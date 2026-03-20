@@ -1,2 +1,3 @@
-# mini-booking-system-fm3c
-Automated issue comment bot repository
+# Mini Booking System Fm3C
+
+Automated issue comment bot repository.
